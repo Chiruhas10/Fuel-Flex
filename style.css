@@ -1,0 +1,93 @@
+.text-brown{
+    color: #4E342E;
+}
+
+.nav-item
+
+{  
+    border-radius: 10px;
+}
+.Hero{
+    background-image:linear-gradient(to bottom, rgba(0, 0, 0, 0.571), rgba(0, 0, 0, 0.571)) ,url(assets/bg.png);
+    background-size: cover;
+    background-position: center; 
+    height: 100vh;
+}
+.BG-4{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)),url(assets/card-4.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.BG-3{
+    background-image:linear-gradient(to bottom, rgba(0, 0, 0, 0.571), rgba(0, 0, 0, 0.571)), url(assets/card-3.webp);
+    background-size: cover;
+    background-position: center;
+}
+.BG-2{
+    background-image:linear-gradient(to bottom, rgba(0, 0, 0, 0.571), rgba(0, 0, 0, 0.571)), url(assets/card-2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.BG-1{
+    background-image:linear-gradient(to bottom, rgba(0, 0, 0, 0.571), rgba(0, 0, 0, 0.571)), url(assets/card-1.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+.BG-1, .BG-2, .BG-3, .BG-4 {
+   transition: background-size 0.3s ease-in-out;
+}
+.BG-1:hover, .BG-2:hover, .BG-3:hover, .BG-4:hover {
+     background-size: 110%;
+   
+    
+}
+.benefit1, .benefit2, .benefit3, .benefit4, .benefit5, .benefit6 {
+    transition: transform 0.3s ease-in-out ;
+}
+.benefit1:hover, .benefit2:hover, .benefit3:hover, .benefit4:hover, .benefit5:hover, .benefit6:hover {
+   transform: scale(1.05);
+   transition: transform 0.3s ease-in-out ;
+   z-index: 1;
+}
+.img1, .img2, .img3, .img4, .img5, .img6 {
+    transition: transform 0.4s ease;
+}
+
+.img1:hover, .img2:hover, .img3:hover, .img4:hover, .img5:hover, .img6:hover {
+    transform: scale(1.05);
+    border-radius: 10px;
+   
+}
+/* .img-wrapper{
+    overflow: hidden;
+    border-radius: 15px;
+} */
+ .join-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.join-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+.join-form button {
+  background: #ff4500;
+  color: white;
+  font-size: 1.1rem;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.join-form button:hover {
+  background: #e63e00;
+  transform: scale(1.05);
+}
